@@ -20,7 +20,7 @@
 
 			<div sclass="main-card">
 				<div sclass="img-card">
-					<image src="/resources/harshith.jpg" />
+					<image src="/resources/harshith.png" />
 				</div>
 				<div sclass="desc-card">
 					<label value="Harshith" />
