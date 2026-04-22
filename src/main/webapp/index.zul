@@ -1,14 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?page title="Banking App" contentType="text/html;charset=UTF-8"?>
+<?page title="The Three Cards" contentType="text/html;charset=UTF-8"?>
 
 <zk xmlns="http://www.zkoss.org/2005/zul"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://www.zkoss.org/2005/zul http://www.zkoss.org/2005/zul/zul.xsd">
-	<style src="/styling/index.css"/>
+	<style src="/styling/index.css" />
 	<window border="none">
 		<hlayout sclass="card-container">
-		
+
+			<div sclass="main-card">
+				<div sclass="img-card">
+					<image src="/resources/IMG_2838 (1).jpeg" />
+				</div>
+				<div sclass="desc-card">
+					<label value="Sai Ramya Sree" />
+				</div>
+			</div>
+
+			<div sclass="main-card">
+				<div sclass="img-card">
+					<image src="/resources/harshith.jpg" />
+				</div>
+				<div sclass="desc-card">
+					<label value="Harshith" />
+				</div>
+			</div>
 			<div sclass="main-card">
 				<div sclass="img-card">
 					<image src="/resources/IMG_2838.jpeg" />
@@ -17,24 +34,7 @@
 					<label value="Nandu Ala" />
 				</div>
 			</div>
-			
-				<div sclass="main-card">
-				<div sclass="img-card">
-					<image src="/resources/harshith.jpg" />
-				</div>
-				<div sclass="desc-card">
-					<label value="Harshith" />
-				</div>
-			</div>
-			
-			<div sclass="main-card">
-				<div sclass="img-card">
-					<image src="/resources/IMG_2838 (1).jpeg" />
-				</div>
-				<div sclass="desc-card">
-					<label value="Ramya" />
-				</div>
-			</div>
+
 		</hlayout>
 	</window>
 
