@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?page title="Banking App" contentType="text/html;charset=UTF-8"?>
+
+<zk xmlns="http://www.zkoss.org/2005/zul"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.zkoss.org/2005/zul http://www.zkoss.org/2005/zul/zul.xsd">
+
+	<window border="none">
+		<hlayout sclass="card-container">
+			<div sclass="main-card">
+				<div sclass="img-card">
+					<img src="/resources/harshith.jpg" />
+				</div>
+				<div sclass="desc-card">
+					<p sclass="desc">Harshith</p>
+				</div>
+			</div>
+			<div sclass="main-card">
+				<div sclass="img-card">
+					<img src="/resources/IMG_2838.jpeg" />
+				</div>
+				<div sclass="desc-card">
+					<p sclass="desc">Nandu</p>
+				</div>
+			</div>
+			<div sclass="main-card">
+				<div sclass="img-card">
+					<img src="/resources/IMG_2838(1).jpeg" />
+				</div>
+				<div sclass="desc-card">
+					<p sclass="desc">Ramya</p>
+				</div>
+			</div>
+		</hlayout>
+	</window>
+
+</zk>
